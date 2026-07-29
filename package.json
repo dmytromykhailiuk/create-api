@@ -1,0 +1,83 @@
+{
+  "name": "@dmytromykhailiuk/create-api",
+  "version": "1.0.0",
+  "description": "A fetch client built from three honest layers — chainable interceptors, offline-aware retries and Cache API strategies. Typed, tested, dependency-light.",
+  "type": "module",
+  "sideEffects": false,
+  "author": "Dmytro Mykhailiuk <dimamykhayluk@gmail.com>",
+  "license": "MIT",
+  "keywords": [
+    "fetch",
+    "http",
+    "http-client",
+    "api",
+    "api-client",
+    "interceptor",
+    "interceptors",
+    "middleware",
+    "retry",
+    "backoff",
+    "cache",
+    "cache-first",
+    "network-first",
+    "offline",
+    "offline-first",
+    "pwa",
+    "typescript",
+    "type-safe"
+  ],
+  "files": ["dist", "README.md"],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "playground": "vite --config vite.playground.config.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "format": "biome format --write .",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@dmytromykhailiuk/cache-request": "^1.0.0",
+    "@dmytromykhailiuk/network-connection": "^1.0.1",
+    "@dmytromykhailiuk/retry-request": "^1.0.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/node": "^22.10.5",
+    "jsdom": "^25.0.1",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dmytromykhailiuk/create-api"
+  },
+  "bugs": {
+    "url": "https://github.com/dmytromykhailiuk/create-api/issues"
+  },
+  "homepage": "https://github.com/dmytromykhailiuk/create-api#readme"
+}
