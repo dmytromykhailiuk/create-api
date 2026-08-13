@@ -1,6 +1,6 @@
 {
   "name": "@dmytromykhailiuk/create-api",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A fetch client built from three honest layers — chainable interceptors, offline-aware retries and Cache API strategies. Typed, tested, dependency-light.",
   "type": "module",
   "sideEffects": false,
@@ -79,5 +79,5 @@
   "bugs": {
     "url": "https://github.com/dmytromykhailiuk/create-api/issues"
   },
-  "homepage": "https://github.com/dmytromykhailiuk/create-api#readme"
+  "homepage": "https://dmytromykhailiuk.github.io/create-api/"
 }
